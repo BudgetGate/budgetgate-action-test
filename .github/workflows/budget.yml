@@ -37,9 +37,9 @@ jobs:
       # Shows that a cached build compiles the same wasm as a clean one.
       - run: sha256sum target/wasm32v1-none/release/*.wasm
 
-      # The Action's v0.2.2 release.
-      - uses: BudgetGate/soroban-budget-action@v0.2.2
+      # The Action's v0.2.4 release.
+      - uses: BudgetGate/soroban-budget-action@v0.2.4
         with:
           fixture-path: budget/fixture.json
-          binary-version: 0.2.5
+          binary-version: 0.2.7
           history-branch: budgetgate-history
