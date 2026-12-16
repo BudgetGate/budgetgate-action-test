@@ -11,6 +11,9 @@ impl Counter {
         let key = symbol_short!("COUNT");
         let n: u32 = env.storage().persistent().get(&key).unwrap_or(0) + 1;
         env.storage().persistent().set(&key, &n);
+        for i in 0..3u32 {
+            env.storage().persistent().set(&(key.clone(), i), &n);
+        }
         n
     }
 }
