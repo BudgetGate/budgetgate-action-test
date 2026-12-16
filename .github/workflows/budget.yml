@@ -38,8 +38,8 @@ jobs:
       - run: sha256sum target/wasm32v1-none/release/*.wasm
 
       # The Action's v0.2.2 release.
-      - uses: BudgetGate/soroban-budget-action@v0.2.2
+      - uses: BudgetGate/soroban-budget-action@e8cabddf7a9e04f9e4f98271d37932810ce32ce4
         with:
           fixture-path: budget/fixture.json
-          binary-version: 0.2.5
+          binary-version: 0.2.7
           history-branch: budgetgate-history
